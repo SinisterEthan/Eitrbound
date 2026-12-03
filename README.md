@@ -14,12 +14,16 @@ A magic path for Valheim from day one. Meadows to the Mistlands: wands, staffs, 
 
 Requires BepInExPack Valheim and Jötunn. Formerly *Oblitus Es Magical Additions*.
 
+## Feedback and bug reports
+
+Found a bug or have feedback? Join the Discord: https://discord.gg/YaQKEmCptD
+
 > **Work in progress:** the Swamp, Mountain, Plains and Mistlands mage armor currently uses a recoloured vanilla look as a temporary stand-in until their full custom models are finished. More polish will keep coming with updates.
 
 ## Gallery
 
 > These images are **Blender renders of the in-game models** (the meshes and textures shipped in Eitrbound 0.8.3, armor posed in the game's own idle pose), not in-game screenshots.
-> Swamp, Mountain, Plains and Mistlands armor is shown with the **recoloured vanilla look**, which is the current default and temporary until the custom models are finished (`[Armor Visuals]` in `OblitusEs.Eitrbound.cfg`; set a set to `Custom` for the alternative custom meshes). Wands are shown at their default in-game size (`Wands/SizeScale` 1.5).
+> Swamp, Mountain, Plains and Mistlands armor is shown with the **recoloured vanilla look**, a temporary stand-in until their custom models are finished. Wands are shown at their default in-game size (`Wands/SizeScale` 1.5).
 
 ### Biomes
 
