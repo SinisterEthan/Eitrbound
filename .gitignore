@@ -1,0 +1,53 @@
+# OS junk (Windows / macOS / Linux)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
+._*
+*~
+.directory
+.Trash-*
+# Editors / IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+# Build output and mod binaries (releases go to Thunderstore, not here)
+bin/
+obj/
+*.dll
+*.pdb
+*.zip
+Releases/
+# Logs and local configs
+*.log
+*.cfg
+LogOutput*.txt
+Environment.props
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets*
+credentials*
+*token*
+# Source art, caches and backups (not public)
+*.blend
+*.blend1
+*.blend@
+*.fbx
+*.obj
+*.glb
+*.psd
+*.kra
+Library/
+Temp/
+Backups/
+*.bak
