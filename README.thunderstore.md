@@ -16,7 +16,7 @@ Requires BepInExPack Valheim and Jötunn. Formerly *Oblitus Es Magical Additions
 
 ## Feedback and bug reports
 
-Found a bug or have feedback? Join the Discord: https://discord.gg/YaQKEmCptD
+Found a bug or have feedback? Join the Discord: https://discord.gg/NYysUcywHZ
 
 > **Work in progress:** the Swamp, Mountain, Plains and Mistlands mage armor currently uses a recoloured vanilla look as a temporary stand-in until their full custom models are finished. More polish will keep coming with updates.
 
